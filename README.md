@@ -44,20 +44,20 @@ Then open: http://localhost:5173
 
 ## 📁 Project Structure
 
-src/
-  main.jsx
-  index.css
-  App.jsx
-  components/
-    Badge.jsx
-    Button.jsx
-    ButtonLink.jsx
-    Container.jsx
-    CoverImage.jsx
-    EmptyState.jsx
-  data/
-    content.js
-  hooks/
+src/ <br/>
+    main. <br/>
+    index. <br/>
+    App.jsx <br/><br/>
+  components/<br/>
+    Badge.jsx<br/>
+    Button.jsx<br/>
+    ButtonLink.jsx<br/>
+    Container.jsx<br/>
+    CoverImage.jsx<br/>
+    EmptyState.jsx<br/><br/>
+  data/<br/>
+    content.js<br/><br/>
+  hooks/<br/>
     useTheme.js
 
 ## 📝 Note on Images
